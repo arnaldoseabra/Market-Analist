@@ -1,0 +1,6 @@
+{
+  "name": "Market Analist",
+  "description": "Plataforma avançada de análise de mercado e geração de roteiros com Inteligência Artificial baseada em engajamento.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
